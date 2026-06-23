@@ -9,7 +9,7 @@ An interactive React dashboard for monitoring and analysing home energy consumpt
 
 ### 🔗 [View the live dashboard →](https://nilushan.github.io/energyGraphs/)
 
-<!-- TODO(nilushan): a screenshot or GIF of the dashboard here would make this README far more compelling. -->
+[![Home Energy Monitoring Dashboard](docs/screenshot.png)](https://nilushan.github.io/energyGraphs/)
 
 ## Features
 
